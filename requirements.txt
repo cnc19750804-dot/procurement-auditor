@@ -1,0 +1,31 @@
+# 政府採購法規 AI 檢核助手 v18.0
+# Python >= 3.9
+
+# Web Framework
+streamlit>=1.28.0
+
+# PDF Processing
+pdfplumber>=0.10.0
+
+# Word Document Generation
+python-docx>=1.0.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Testing
+pytest>=7.4.0
+
+# OCR 掃描檔支援 (選用)
+# 如需處理掃描檔 PDF，請安裝以下套件並安裝 Tesseract OCR
+# pytesseract>=0.3.10
+# pdf2image>=1.16.0
+# pillow>=10.0.0
+# Tesseract OCR 安裝說明：
+# - Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# - 安裝時請勾選「繁體中文」語言包
+# - 將 Tesseract 安裝路徑加入系統 PATH
+# 
+# Poppler 安裝說明 (pdf2image 需要)：
+# - Windows: https://github.com/oschwartz10612/poppler-windows/releases
+# - 解壓後將 bin 資料夾路徑加入系統 PATH
